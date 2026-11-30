@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm tsk</h1>
+<h1 align="center">Hi 👋, I'm fliby</h1>
 <h3 align="center">🎨 Logo Designer & 💻 Developer</h3>
 
 <p align="center">
